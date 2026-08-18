@@ -25,42 +25,110 @@ export default function HomeView(root) {
     <div class="scrub" aria-hidden="true"><i id="scrubFill"></i></div>
 
     <section class="hero" id="hero">
-      <p class="eyebrow">An interactive journey through existence</p>
-      <h1 class="hero-title">Genesis</h1>
-      <p class="hero-tag" id="heroTag">Everything began with almost nothing.</p>
+      <p class="eyebrow">Chapter One</p>
+      <h1 class="hero-title">Genessis</h1>
+      <p class="hero-tag" id="heroTag">From the void, something stirs. A world begins to take shape — slowly, deliberately, inevitably. Scroll to watch it form.</p>
       <div class="cta">
-        <a class="btn btn--solid" href="/origin" data-link>Begin the journey <span class="arr">→</span></a>
-        <a class="btn" href="/archive" data-link>Explore the archive</a>
+        <a class="btn btn--solid" href="#origin">Enter</a>
+        <a class="btn" href="#frames">Discover</a>
+        <a class="btn btn--gold" href="/archive" data-link>Archive <span class="arr">→</span></a>
       </div>
       <p class="scroll-hint">Scroll to animate</p>
     </section>
 
     <div class="hero-swap" id="heroSwap" aria-hidden="true">
-      <h2>From one particle<br />to everything we know.</h2>
-      <p>Scroll on — the sequence is only beginning.</p>
+      <h2>From the void,<br /><em>something stirs.</em></h2>
+      <p>A world assembling itself out of dust and intention.</p>
     </div>
 
-    <section class="section" id="origin-story">
+    <!-- ORIGIN SECTION -->
+    <section class="section" id="origin">
       <div class="wrap origin-story">
         <div class="story-img" data-reveal>
-          <img src="${frameURL(61)}" alt="An early frame of the genesis sequence" loading="lazy" width="1920" height="1080" />
+          <img src="${frameURL(61)}" alt="The genesis scene frame 061" loading="lazy" width="1920" height="1080" />
         </div>
         <div>
-          <p class="eyebrow" data-reveal><em>01</em> / Origin</p>
-          <h2 class="story-heading" data-mask><span class="mask-inner">Before there was a world,<br />there was <em>possibility</em>.</span></h2>
+          <p class="eyebrow" data-reveal>The Origin</p>
+          <h2 class="story-heading" data-mask><span class="mask-inner">Everything begins<br /><em>in the dark</em></span></h2>
           <p class="section-copy" data-reveal>
-            Every galaxy, planet, organism, city and idea can be traced through an extraordinary chain
-            of transformations. GENESIS follows that chain — from the smallest scales of matter to the
-            complexity of civilization.
+            Long before light, before motion, before form — there was only the dark. Then, at the centre of nothing,
+            a single point of energy woke up. This film is that waking: a world assembling itself out of dust and
+            intention, frame by frame, until it can finally be called by name.
           </p>
+          <div style="margin-top:28px" data-reveal>
+            <a class="mile-link" href="/origin" data-link>Read full origin chapter <span class="arr">→</span></a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="journey">
+    <!-- FRAMES GALLERY SECTION -->
+    <section class="section alt" id="frames">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>Frames of Origin</p>
+        <h2 class="section-title" data-mask><span class="mask-inner">Moments from<br /><em>the sequence</em></span></h2>
+        <div class="gallery-grid">
+          <figure class="gallery-card" data-reveal>
+            <img src="${frameURL(1)}" alt="Frame 001" loading="lazy" width="640" height="360" />
+            <figcaption>001 · The void</figcaption>
+          </figure>
+          <figure class="gallery-card" data-reveal>
+            <img src="${frameURL(41)}" alt="Frame 041" loading="lazy" width="640" height="360" />
+            <figcaption>041 · Awakening</figcaption>
+          </figure>
+          <figure class="gallery-card" data-reveal>
+            <img src="${frameURL(81)}" alt="Frame 081" loading="lazy" width="640" height="360" />
+            <figcaption>081 · Stirring</figcaption>
+          </figure>
+          <figure class="gallery-card" data-reveal>
+            <img src="${frameURL(121)}" alt="Frame 121" loading="lazy" width="640" height="360" />
+            <figcaption>121 · Taking form</figcaption>
+          </figure>
+          <figure class="gallery-card" data-reveal>
+            <img src="${frameURL(171)}" alt="Frame 171" loading="lazy" width="640" height="360" />
+            <figcaption>171 · Brightening</figcaption>
+          </figure>
+          <figure class="gallery-card" data-reveal>
+            <img src="${frameURL(240)}" alt="Frame 240" loading="lazy" width="640" height="360" />
+            <figcaption>240 · Genesis</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAPTERS SECTION -->
+    <section class="section" id="chapters">
+      <div class="wrap">
+        <p class="eyebrow" data-reveal>What comes next</p>
+        <h2 class="section-title" data-mask><span class="mask-inner">More chapters<br /><em>are forming</em></span></h2>
+        <div class="ch-cards">
+          <a class="ch-card" href="/origin" data-link data-reveal>
+            <span class="num">Chapter Two</span>
+            <h3>The Awakening</h3>
+            <p>The core stabilises. Energy learns rhythm, and the first light finds its voice.</p>
+            <span class="arr">Explore →</span>
+          </a>
+          <a class="ch-card" href="/cosmos" data-link data-reveal>
+            <span class="num">Chapter Three</span>
+            <h3>The Expansion</h3>
+            <p>Waves travel outward. What was one becomes many, and the dark learns distance.</p>
+            <span class="arr">Explore →</span>
+          </a>
+          <a class="ch-card" href="/future" data-link data-reveal>
+            <span class="num">Chapter Four</span>
+            <h3>The Return</h3>
+            <p>Everything that scattered begins its long, patient journey back home.</p>
+            <span class="arr">Explore →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 13.8B YEAR JOURNEY TIMELINE -->
+    <section class="section alt" id="journey">
       <div class="wrap">
         <div class="journey-head" data-reveal>
-          <p class="eyebrow"><em>02</em> / The Journey</p>
+          <p class="eyebrow"><em>Timeline</em> / The Journey</p>
           <h2>13.8 billion years<br />in one journey.</h2>
         </div>
         <div class="journey" id="journeyList">
