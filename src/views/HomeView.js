@@ -26,7 +26,7 @@ export default function HomeView(root) {
 
     <section class="hero" id="hero">
       <p class="eyebrow">Chapter One</p>
-      <h1 class="hero-title">Genessis</h1>
+      <h1 class="hero-title">Genesis</h1>
       <p class="hero-tag" id="heroTag">From the void, something stirs. A world begins to take shape — slowly, deliberately, inevitably. Scroll to watch it form.</p>
       <div class="cta">
         <a class="btn btn--solid" href="#origin">Enter</a>
