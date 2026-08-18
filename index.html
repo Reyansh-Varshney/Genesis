@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="GENESIS — an interactive journey through existence, from the first particle to everything we know." />
+<meta name="theme-color" content="#060809" />
+<title>GENESIS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@300;400;500;600;700;800&family=Archivo:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>html{background:#060809}</style>
+</head>
+<body>
+<noscript><p style="color:#eae6de;padding:24px;font-family:sans-serif">GENESIS requires JavaScript to render. Please enable it.</p></noscript>
+
+<div class="grain" aria-hidden="true"></div>
+<div class="progress" aria-hidden="true"><i></i></div>
+<header id="navbar"></header>
+<main id="view"></main>
+<footer id="footer"></footer>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <p>Assembling the sequence</p>
+  <div class="loader-bar"><i id="loadBar"></i></div>
+</div>
+
+<div id="transition" aria-hidden="true">
+  <div class="t-curtain"></div>
+  <div class="t-title"><span id="transitionTitle">GENESIS</span></div>
+</div>
+
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>

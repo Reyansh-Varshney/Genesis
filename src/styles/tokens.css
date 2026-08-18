@@ -1,0 +1,49 @@
+:root {
+  --void: #060809;
+  --surface: #0b0e12;
+  --bone: #eae6de;
+  --electric: #5e8bff;
+  --gold: #c9a361;
+  --dim: #9aa6b2;
+  --faint: rgba(234, 230, 222, 0.55);
+  --line: rgba(234, 230, 222, 0.12);
+  --line-strong: rgba(234, 230, 222, 0.26);
+
+  --font-display: "Unbounded", "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Archivo", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", monospace;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.83, 0, 0.17, 1);
+
+  --t-micro: 180ms;
+  --t-fast: 320ms;
+  --t-reveal: 900ms;
+  --t-page: 700ms;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  --section-pad: clamp(96px, 14vh, 168px);
+  --container: 1240px;
+  --gutter: clamp(20px, 4vw, 48px);
+
+  --z-canvas: 0;
+  --z-veil: 1;
+  --z-grain: 2;
+  --z-shell: 3;
+  --z-scrub: 6;
+  --z-loader: 8;
+  --z-nav: 100;
+  --z-overlay: 300;
+  --z-progress: 400;
+  --z-transition: 1000;
+}
